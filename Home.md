@@ -21,9 +21,12 @@ Elke week is opgedeelt als volgt:
 - Feedback vragen > vragen aan teamleden/docenten mbt. mijn werk/functioneren
 - Hulpvragen > waar had/heb ik hulp bij nodig
 
+
 ## week 1 tot 3
 
 Week 1 tot 3 was gevuld met heel veel nieuwe informatie. Alle tools waren allemaal nieuw voor mij, wat ik alleen maar leuk vind, want zo'n nieuwsgierig persoon ben ik wel. Ik kon de nieuwe stof over het algemeen goed onder de knie krijgen en ben al lekker aan de slag gegaan met dat wat we al geleerd hebben.
+
+
 
 ### Product
 
@@ -46,6 +49,8 @@ Dit heeft me goed geholpen om meteen de juiste weg in te duiken en beter te visu
 
 Verder heb ik me een beetje buiten mijn `Back-end` specialisatie ook nog een beetje verdiept in wat nieuwe front-end dingetjes, zoals GSAP en SASS effectjes die ik tegen kwam in codepen, gewoon omdat ik dat leuk vind.
 
+
+
 ### Proces
 
 In het proces ga ik verder in op welke keuzes ik en mijn team hebben gemaakt deze weken en waarom we waarvoor hebben gekozen.
@@ -63,6 +68,8 @@ Verder zullen we veel error handling gaan doen > if else statements, async funct
 
 Tot nu toe is alles nog relevant en geschikt. Dit zijn de basistechnieken waar we ons tenslotte heel het project mee bezig zullen houden.
 
+
+
 ### Feedback vragen
 
 Vragen die ik heb over het project aan mijn teamleden en de docenten ver de samenwerking/functioneren
@@ -77,6 +84,8 @@ Vragen aan de docent(en):
 
 - Is er binnen de opdracht ruimte voor experimentele technieken/tools
 - Wat verwachten jullie uiteindelijk als uitgewerkt product
+
+
 
 ### Hulp vragen
 
