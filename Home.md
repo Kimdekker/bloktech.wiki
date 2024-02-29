@@ -42,12 +42,12 @@ De volgende tools heb ik in deze eerste weken onderzocht en mee getinkerd:
 - Node.JS
 - Git en de terminal
 
-Met al deze tools heb ik nog niet/bijna nooit mee hoeven werken. Ik had NPM en Node.js al wel een keer eerder geinstalleerd, maar verder was alles nog een raadsel. Ik ben buiten de lessen om veel gaan verdiepen om de stof zo snel mogelijk tot mij te kunnen nemen. Dat is iets wat ik eigenlijk altijd doe omdat ik te nieuwsgierig ben het niet te doen.
+Met al deze tools heb ik nog niet/bijna nooit mee hoeven werken. Ik had `NPM` en `Node.js` al wel een keer eerder geinstalleerd, maar verder was alles nog een raadsel. Ik ben buiten de lessen om veel gaan verdiepen om de stof zo snel mogelijk tot mij te kunnen nemen. Dat is iets wat ik eigenlijk altijd doe omdat ik te nieuwsgierig ben het niet te doen.
 
-Zo heb ik cheatsheets gemaakt in notion voor Mongo, Node, EJS en Express, inclusief voorbeelden, best practices etc. 
-Dit heeft me goed geholpen om meteen de juiste weg in te duiken en beter te visualiseren waar ik me aankomende weken precies mee bezig ga houden. Ook lees/bekijk ik veel info over de modules. Zo weet ik dat de meeste dev's Express, node en mongo het vaakst gebruiken met React.JS.
+Zo heb ik cheatsheets gemaakt in notion voor `Mongo`, `Node`, `EJS` en `Express`, inclusief voorbeelden, best practices etc. 
+Dit heeft me goed geholpen om meteen de juiste weg in te duiken en beter te visualiseren waar ik me aankomende weken precies mee bezig ga houden. Ook lees/bekijk ik veel info over de modules. Zo weet ik dat de meeste dev's `Express`, `node` en `mongo` het vaakst gebruiken met `React.JS`.
 
-Verder heb ik me een beetje buiten mijn `Back-end` specialisatie ook nog een beetje verdiept in wat nieuwe front-end dingetjes, zoals GSAP en SASS effectjes die ik tegen kwam in codepen, gewoon omdat ik dat leuk vind.
+Verder heb ik me een beetje buiten mijn `Back-end` specialisatie ook nog een beetje verdiept in wat nieuwe front-end dingetjes, zoals `GSAP` en `SASS` effectjes die ik tegen kwam in codepen, gewoon omdat ik dat leuk vind.
 
 
 
@@ -55,14 +55,14 @@ Verder heb ik me een beetje buiten mijn `Back-end` specialisatie ook nog een bee
 
 In het proces ga ik verder in op welke keuzes ik en mijn team hebben gemaakt deze weken en waarom we waarvoor hebben gekozen.
 
-Voor dit project heb ik ervcoor gekozen om `Back-end` te gaan doen, omdat ik vind dat ik mezelf hier het meest bij uitdaag. Front-end is voor mij dit project denk ik te makkelijk en ben klaar voor meer uitdagingen.
+Voor dit project heb ik ervoor gekozen om `Back-end` te gaan doen, omdat ik vind dat ik mezelf hier het meest bij uitdaag. Front-end is voor mij dit project denk ik te makkelijk en ben klaar voor meer uitdagingen.
 
 #### Welke oplossingen kan ik gebruiken in mijn product?
 
 Voor het eindproduct gaan we als team een eigen database moeten maken en structureren die gaat samenwerken met de API van het [rijksmuseum](https://data.rijksmuseum.nl/object-metadata/api/). Deze 2 zullen er samen voor gaan zorgen dat onze gebruikers bij hun perfecte schilderij gaan komen.
 
 Binnen de database zullen we niet kunnen ontkomen aan het gebruiken van `GET` en `POST` requests. Een `DELETE` request wellicht ook maar zal niet het belangrijkste zijn. Een `PATCH` request zal misschien ook nodig kunnen zijn als een gebruiker een keuze wilt aanpassen.
-Verder zullen we veel error handling gaan doen > if else statements, async functions etc.
+Verder zullen we veel error handling gaan doen > `if else` statements, `async` functions etc.
 
 #### Welke is het meest geschikt en waarom?
 
