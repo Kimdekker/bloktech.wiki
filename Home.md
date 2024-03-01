@@ -8,10 +8,10 @@ Nou.. Ga er lekker voor zitten, neem een thee'tje, snackie erbij, lets go!
 
 ## Inhoudsopgave
 
-1. [Week 1 tot 3](#week3)
-2. [Week 4](#week4)
-3. [Week 5](#week5)
-4. [Week 6](#week6)
+1. [Week 1 tot 3](#week_1_tot_3)
+2. [Week 4](#week_4)
+3. [Week 5](#week_5)
+4. [Week 6](#week_6)
 etc.
 
 Elke week is opgedeelt als volgt:
@@ -49,8 +49,6 @@ Dit heeft me goed geholpen om meteen de juiste weg in te duiken en beter te visu
 
 Verder heb ik me een beetje buiten mijn `Back-end` specialisatie ook nog een beetje verdiept in wat nieuwe front-end dingetjes, zoals `GSAP` en `SASS` effectjes die ik tegen kwam in codepen, gewoon omdat ik dat leuk vind.
 
-
-
 ### Proces
 
 In het proces ga ik verder in op welke keuzes ik en mijn team hebben gemaakt deze weken en waarom we waarvoor hebben gekozen.
@@ -58,6 +56,8 @@ In het proces ga ik verder in op welke keuzes ik en mijn team hebben gemaakt dez
 Voor dit project heb ik ervoor gekozen om `Back-end` te gaan doen, omdat ik vind dat ik mezelf hier het meest bij uitdaag. Front-end is voor mij dit project denk ik te makkelijk en ben klaar voor meer uitdagingen.
 
 #### Welke oplossingen kan ik gebruiken in mijn product?
+
+We hebben als team een concept bedacht en een uitgaansrichting. Ook hebben we nagedacht over de doelgroep en hebben groepsgenootjes al wat schetsen gemaakt van het idee. We zijn als team een teamverdeling gaan maken en hebben een overzicht gemaakt in Trello, waar we van elkaar kunnen zien waar we mee bezig zijn + wat er nog gedaan moet worden. Vanuit hier kunnen we verder werken.
 
 Voor het eindproduct gaan we als team een eigen database moeten maken en structureren die gaat samenwerken met de API van het [rijksmuseum](https://data.rijksmuseum.nl/object-metadata/api/). Deze 2 zullen er samen voor gaan zorgen dat onze gebruikers bij hun perfecte schilderij gaan komen.
 
@@ -68,7 +68,11 @@ Verder zullen we veel error handling gaan doen > `if else` statements, `async` f
 
 Tot nu toe is alles nog relevant en geschikt. Dit zijn de basistechnieken waar we ons tenslotte heel het project mee bezig zullen houden.
 
+#### Dingen die ik  heb geleerd in het proces
 
+In het proces heb ik al een aantal dingen geleerd over `express` `node` `mongo` en `EJS`. Zo ben ik al bezig geweest met het opzetten van de database in atlas > mongoDB. Heb ik al wat `GET` en `POST` requests gedaan en ben bezig geweest met het maken van een login + registreer functie. Deze werkt al redelijk goed en heb al nagedacht over wat een logische url structuur is. Zo is het dashboard al voorzien van een `Object _id` inplaats van een username.
+
+In EJS heb ik een juiste mapjes structuur gemaakt, met `.ejs` files, waarin ik gebruik maak van `data renderen` en dynamische content inladen via `<% include file.ejs %>`.
 
 ### Feedback vragen
 
