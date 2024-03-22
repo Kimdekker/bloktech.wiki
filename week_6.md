@@ -73,6 +73,54 @@ const global = { // vul lijst aan als er in de routes een object not defined is 
 // client en ObjectId staan in de middleware meer naar boven*
 ```
 
+Dan in mijn routes wrap ik de totale code met die global array function en return ik de value:
+```
+module.exports = function(global) {
+
+const express = require('express');
+const router = express.Router();
+const { usersCollection, vragenCollection, client, ObjectId} = global; 
+
+// VRAGEN
+
+router.get('/:number', async (req, res) => {
+    const number = parseInt(req.params.number, 10);
+    const vraag = await vragenCollection.findOne({ "number": number });
+    res.render('vragen', { vraag: vraag, nextId: number + 1, prevId: number - 1}); //zorgt ervoor dat de http > vragen/ +1 worden of -1 bij navigeren van de knoppen
+});
+
+
+router.post('/', async (req, res) => {
+    const questionNumber = req.body.questionNumber; //nummer van de vraag > nodig om de geantwoordde  vraag aan het juiste vraagnummer te koppelen
+    const antwoord = req.body.answer; //een antwoord in de form
+    const navigate = req.body.navigate; // navigate is de buttonnaam van de next en prev buttons > zodat ik elke waarde kan opslaan in de DB
+
+    const user = req.session.user;
+
+    if (user && client.topology.isConnected()) { //als de user is verbonden en ingelogd
+        const result = await usersCollection.updateOne( //updat het volgende in de DB
+            { _id: new ObjectId(user._id) }, //op het user id uit de session cookie
+            { $set: { [`quizAntwoorden.${questionNumber}`]: antwoord } } // set > pas aan, of voeg toe > vraagnummer: [gegeven antwoord]
+        );
+        if (result.modifiedCount > 0) { // als er 1 o0f meer onderdelen zijn veranderd of aangepast...
+            if (navigate) { //redirect naar het volgende vraagnummer
+                res.redirect(`/vragen/${navigate}`); //vragen + het vraagnummer die ik uit de form haal
+            } else {
+                res.redirect(`/quizResultaten`); //anders, direct naar de quizResultaten
+            }
+        }
+    } else { // als  hij niet ingelogd is, dan word doorgestuurd naar login
+        res.redirect(`/login`);
+    }
+});
+
+return router;
+
+}
+```
+
+Zie in line 5 hoe ik de benodigde variables ophaal uit de server.js.
+
 Dit allemaal omdat het het beste werkt voor mijn code, omdat ik het zo goed begrijp, praktisch is en een nette oplossing is, alhoewel het nog net beter kan met een db.js waar ik de waardes in kan storen, zal dat niet mega moeilijk zijn om nog toe te voegen. Komt goed!
 
 ### Feedback vragen
