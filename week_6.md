@@ -4,7 +4,7 @@ Week 6 stond in het teken van routes, maar eerst heb ik het quizvragen gedeelte 
 
 Daarna ben ik bezig geweest met het maken van een handige `server.js` structuur. In het begin van de week had ik al mijn routes gestored in de `server.js`. Maar omdat ik weet dat ik nog wat meer routes ga schrijven, zal het handig zijn om deze op te gaan slaan in een `routes` map, met daarin routes gesorteerd op requists. 
 
-Als laatste heb ik de xss module geïnstalleerd heb dit toegepast, zodat de site nog meer secure is
+Als laatste heb ik de xss module geïnstalleerd heb dit toegepast, zodat de site nog meer secure is! 
 
 ### Product
 
@@ -13,6 +13,8 @@ Als laatste heb ik de xss module geïnstalleerd heb dit toegepast, zodat de site
 Ik heb me verdiept in de collectie en filters van de RIJKS API en heb ik veel onderzoek gedaan naar welke filters met elkaar overeen konden en welke ik kon gebruiken om een mooie fetch met weinig, maar genoeg resultaten te kunnen maken. Dit heb ik in een spreadsheet geschreven en kan ik volgende week gebruiken in mijn part2 van de quiz > quizresultaten.
 
 Verder heb ik me verdiept in routes in submappen plaatsen en deze vanuit de server.js oproepen. Dit was nog best lastig, want ik kreeg te maken met een aantal dingen die niet in de uitleg/Youtube tutorials beschreven stonden. Ik moest dus zelf dingen tweaken en onderzoeken om het allemaal een beetje industry-standard op te lossen. Uiteindelijk gelukt, hoewel ik eventueel later in het project nog ga kijken om een db.js aan te maken en om daar de values in te storen, omdat dit nog net een betere manier zou moeten zijn.
+
+Dan heb ik nog wat onderzoekacties ondernomen om xss te laten werken in de code. En na wat puzzelen en experimenteren was dat vrij snel all set.
 
 ### Proces
 
@@ -170,6 +172,8 @@ module.exports = {
 
 De function in de routes is daarom ook iets veranderd en we hoeven ook niet meer te vewijzen code met een variable.
 Voorbeeld login.js:
+
+```
 module.exports = function({ usersCollection }) {
 
 const express = require('express');
@@ -215,7 +219,9 @@ router.post('/', async (req, res) => {
 return router;
 
 }
+```
 
+In het voorbeeld hierboven zie je tevens hoe ik xss toe heb gevoegd. Dit heb ik ook zo gedaan op de register page.
 
 ### Feedback vragen
 
