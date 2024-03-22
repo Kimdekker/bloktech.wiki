@@ -136,5 +136,4 @@ Vragen aan de docent(en):
 ### Hulp vragen
 
 - Danny vertelde dat ik op randje mongoose zit. Hoezo op het randje en welke voordelen bieden mongoose me precies?
-- Ik heb xss toegevoegd nog even, maar is het zo goed geimplementeerd: `const xss = xss, { username, password } = req.body;`
 - Voor het team: de login en registreer pagina's zijn inmiddels al een tijdje af, maar kan een van jullie fronties nog even de background goed stylen en eventueel de rest?
