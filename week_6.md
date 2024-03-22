@@ -4,6 +4,8 @@ Week 6 stond in het teken van routes, maar eerst heb ik het quizvragen gedeelte 
 
 Daarna ben ik bezig geweest met het maken van een handige `server.js` structuur. In het begin van de week had ik al mijn routes gestored in de `server.js`. Maar omdat ik weet dat ik nog wat meer routes ga schrijven, zal het handig zijn om deze op te gaan slaan in een `routes` map, met daarin routes gesorteerd op requists. 
 
+Als laatste heb ik de xss module geïnstalleerd heb dit toegepast, zodat de site nog meer secure is
+
 ### Product
 
 #### In welke onderwerpen (technisch/visual/interactie) heb je je deze week verdiept?
@@ -122,6 +124,98 @@ return router;
 Zie in line 5 hoe ik de benodigde variables ophaal uit de server.js.
 
 Dit allemaal omdat het het beste werkt voor mijn code, omdat ik het zo goed begrijp, praktisch is en een nette oplossing is, alhoewel het nog net beter kan met een db.js waar ik de waardes in kan storen, zal dat niet mega moeilijk zijn om nog toe te voegen. Komt goed!
+
+**Edit 22 maart 2024 14:00**
+
+Gefixt! er is nu een extre database.js waar alle mongoDB database stuff staat gestored.
+Deze ziet er zo uit:
+```
+const { MongoClient, ServerApiVersion, ObjectId, CommandStartedEvent } = require('mongodb');
+
+// MongoDB connection URI
+const uri = `mongodb+srv://${process.env.DB_USERNAME}:${process.env.DB_PASSWORD}@${process.env.DB_HOST}/?retryWrites=true&w=majority`
+const client = new MongoClient(uri, {
+    serverApi: {
+      version: ServerApiVersion.v1,
+      strict: true,
+      deprecationErrors: true,
+    }
+})
+
+// Connect to MongoDB
+const connectDB = async () => {
+    try {
+        await client.connect();
+        console.log('Connected to MongoDB');
+    } catch (err) {
+        console.error('Error connecting to MongoDB:', err);
+    }
+};
+
+
+// global constants
+const db = client.db(process.env.DB_NAME);
+const usersCollection = db.collection(process.env.DB_USER_COLLECTION);
+const vragenCollection = db.collection(process.env.DB_VRAGEN_COLLECTION);
+
+module.exports = {
+  connectDB,
+  client,
+  ObjectId,
+  db,
+  usersCollection,
+  vragenCollection,
+};
+```
+
+De function in de routes is daarom ook iets veranderd en we hoeven ook niet meer te vewijzen code met een variable.
+Voorbeeld login.js:
+module.exports = function({ usersCollection }) {
+
+const express = require('express');
+const router = express.Router();
+
+const bcrypt = require('bcrypt');
+const xss = require('xss');
+
+// Login
+
+router.get('/', (req, res) => {
+    // Check if user is already logged in
+    if (req.session.user) {
+        res.redirect(`/dashboard/${req.session.user._id}`);
+    } else {
+        res.render('login');
+    }
+});
+
+router.post('/', async (req, res) => {
+    const { username, password } = req.body;
+    let sanatisedUsername = xss(username);
+    let sanatisedPassword = xss(password);
+    
+    const user = await usersCollection.findOne({ username: sanatisedUsername });
+
+    if (user) {
+        bcrypt.compare(sanatisedPassword, user.password, (err, isMatch) => { //vergelijkt de het wachtwoord en het wachtwoord van de ingevulde user in de database
+            if (err) { 
+                console.log(err);
+            } else if (isMatch) {
+                req.session.user = user; // maak een session aan voor de  ingelogde gebruiker
+                res.redirect(`/dashboard/${user._id}`);
+            } else {
+                res.render('login', { error: 'ongeldige gebruikersnaam of wachtwoord' });
+            }
+        });
+    } else {
+        res.render('login', { error: 'ongeldige gebruikersnaam of wachtwoord' });
+    }
+});
+
+return router;
+
+}
+
 
 ### Feedback vragen
 
