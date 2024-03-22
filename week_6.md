@@ -17,6 +17,16 @@ Verder heb ik me verdiept in routes in submappen plaatsen en deze vanuit de serv
 #### Welke oplossingen kan ik gebruiken in mijn product?
 
 Voor het eerst was niet veel "oplossing gebruiken" shizzle nodig. Het was gewoon one way or the highway.
+Schets van vorige week over systeemwerking:
+![filterfunction](https://github.com/Kimdekker/bloktech/assets/95023344/cbc99152-8f88-4af8-8b10-0c442e84aba1)
+
+In de database choices stored:
+<img width="326" alt="choices" src="https://github.com/Kimdekker/bloktech/assets/95023344/02b02120-8f5f-4792-961b-1a2385537eb2">
+
+
+Resultaat spreadsheet:
+<img width="549" alt="fetchURL" src="https://github.com/Kimdekker/bloktech/assets/95023344/de4abbb8-e36c-403e-afc8-d1f9cd66ee5f">
+
 
 Voor het storen van data waren een paar iteraties op de code nodig, eerst maakte ik routes aan en plaatste daar de pure basics in. 
 Vervolgens werktte er een aantal variables niet, waardoor ik die variables over ging plaatsen naar de route. Vervolgens werktte er meer niet, en voor ik het wist stond 2/3e van de server.js middleware in mijn route. Dat was niet helemaal de fantastische manier waar ik op had gehoopt. 
