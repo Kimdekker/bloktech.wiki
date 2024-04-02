@@ -60,26 +60,50 @@ Online las/zag ik veel over de module `Axios`. Met deze module zou je met onze t
 
 Axios biedt, tegenover de FetchAPI een makkelijke manier om binnen de serverside een fetch te maken in je route. Je zou hier volgens de documentatie veel flexibele opties hebben, maar die heb ik zelf niet echt gebruikt.
 
+**Wat ik wil is als volgt:**
+- 1. Verzamel de stukjes endpoint die we opgeslagen hebben in de userCollection
+- 2. Skip de eerste key, voeg de volgende keys in 2-tallen samen in 1 request
+- 3. Bouw de request URL op en fetch de data met de juiste parameters
+- 4. laat de resultaten zien in de .EJS
+
+We zijn uiteraard op de simpele manier gestart > skip de eerste key, en fetch de andere endpoints in de URL code.
+Ik zorg er nu voor dat de pure basics moeten werken. 
+
+Hier zaten al een aantal punten die ik moest oplossen, om de fetch te laten werken. Dit gaan we volgende week weer fixen, want we zitten dan inmiddels alweer op het eind van deze week.
+
+<img width="246" alt="6" src="https://github.com/Kimdekker/bloktech/assets/95023344/3c4968f5-5f4f-4fca-8757-a9f5ef8c652d">
+<img width="481" alt="4" src="https://github.com/Kimdekker/bloktech/assets/95023344/fb60fa18-479a-40f0-aa76-20b08187518a">
+
+
 
 ### Proces
 
 #### Welke oplossingen kan ik gebruiken in mijn product?
 
+Zoals hierboven te lezen is, heb ik meerdere manieren geprobeerd om uiteindelijk de fetch te kunnen maken, zo heb ik een utility aangemaakt, session storage uitgeprobeerd en de easy way gebruikt. 
+
+Ook heb ik Mongoose uitgeprobeerd omdat dit de industry standard is voor werken met MongoDB.
+
+En heb ik eens gebruik gemaakt van de axios module, die easy fetching zou moeten aanbieden.
 
 #### Welke is het meest geschikt en waarom?
 
+Voor het eerste punt bleek uit 'the hard way' dat voor nu, het op de makkelijke manier eerst werkend krijgen de weg naar succes bleek te zijn. En vanuit daar kunnen we het altijd mooier maken.
+
+Mongoose is een framework die ik uiteindelijk niet ga gebruiken. Daar is het nu gewoon te laat voor.
+
+Axios is handig, vind ik, in gebruik. Het fetchen was eigenlijk heel makkelijk. Would recommend. Niet perse nodig, maar het werkt nu in mijn code en ik vind het leuk dat dat zo werkt.
 
 ### Feedback vragen
 
 Vragen aan mijn teamleden wat betreft het project:
 
-- Zijn jullie fronties al goed aan het samenwerken en met elkaar bezig? Ik heb daar geen goeie view op
-- Hoe ver zijn jullie met de taken? 
+- Welke html pagina's kan ik nou gaan .ejs'en?
+- Hoever zijn jullie daarin?
 
 Vragen aan de docent(en):
-- Geen
+- x
 
 ### Hulp vragen
 
-- Danny vertelde dat ik op randje mongoose zit. Hoezo op het randje en welke voordelen bieden mongoose me precies?
-- Voor het team: de login en registreer pagina's zijn inmiddels al een tijdje af, maar kan een van jullie fronties nog even de background goed stylen en eventueel de rest?
+- x
