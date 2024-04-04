@@ -6,6 +6,20 @@
 
 #### In welke onderwerpen (technisch/visual/interactie) heb je je deze week verdiept?
 
+```
+router.post('/addArtObject', (req, res) => {
+    const artObjectNumber = req.session.artObjectNumber; // Vraag artObjectNumber op vanuit session
+    const userId = req.session.user;
+  
+    User.updateOne(
+      { _id: userId },
+      { $push: { mijnArtObjecten: { objectNumber: artObjectNumber, objectFound: false } } }
+    )
+    // .then(() => res.redirect('/myArtworks')) // Redirect to the myArtworks page
+    .catch(err => console.error(err)); // Handle errors
+  });
+```
+
 
 ### Proces
 
