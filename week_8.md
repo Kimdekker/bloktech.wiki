@@ -39,6 +39,26 @@ $.ajax({
 });
 ```
 
+```
+    let element = document.getElementById("kunstwerkFoto");
+    let className = element.className;
+
+    fetch('/updateObject', {
+      method: 'POST',
+      headers: {
+          'Content-Type': 'application/json',
+      },
+
+      body: JSON.stringify({ objectNumber: className }),
+  })
+  .then(response => response.json())
+  .then(data => {
+      console.log('Success:', data);
+  })
+  .catch((error) => {
+      console.error('Error:', error);
+  });
+```
 
 ### Proces
 
