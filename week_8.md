@@ -20,6 +20,25 @@ router.post('/addArtObject', (req, res) => {
   });
 ```
 
+ajax
+```
+$.ajax({
+    type: "POST",
+    url: '/quizResultaten',
+    data: jouwData,
+    success: function(response) {
+        if (response.status === 'success') {
+            // Werk de pagina bij met de nieuwe gegevens
+        } else {
+            // Toon een foutmelding
+        }
+    },
+    error: function(error) {
+        // Behandel de fout
+    }
+});
+```
+
 
 ### Proces
 
