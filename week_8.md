@@ -75,7 +75,17 @@ En hier dacht ik dat ik geen goeie fetch uit kon voeren omdat iets niet compatib
 
 Dit hierboven waren allemaal failed attempts, maar ik heb allemaal betere opties gevonden die goed werkte, waardoor het allemaal best fijn werkt. Back-end is meer dan finished, zo in mn eentje vind ik dat er een hoop goed werkt.
 
-Ook moest ik de final CSS ermee toevoegen, wat ervoor zorgte dat ik veel werk moest doen om het compatible te maken, en dat lukte niet zo lekker, omdat t allemaal een beetje door de war was aangeleverd (in verschillende repo's, verschillende soorten code opbouw, img'es verzamelen, script linken etc.). 
+Ook moest ik de final CSS ermee toevoegen, wat ervoor zorgte dat ik veel werk moest doen om het compatible te maken, en dat lukte niet zo lekker, omdat t allemaal een beetje door de war was aangeleverd (in verschillende repo's, verschillende soorten code opbouw, img'es verzamelen, scrip
+![oo en info](https://github.com/Kimdekker/bloktech/assets/95023344/ff7b546f-43c8-4897-a696-50d05955b639)
+![quiz](https://github.com/Kimdekker/bloktech/assets/95023344/09dc6f28-76ce-4e74-a0bf-e98b084ec599)
+![quizresultaten](https://github.com/Kimdekker/bloktech/assets/95023344/e5a76cd9-7fc3-4ac6-83b5-23f50ce0d119)
+t linken
+![account](https://github.com/Kimdekker/bloktech/assets/95023344/a8709bca-e0d8-43bc-8cd1-9e295c5ee0be)
+![favorites](https://github.com/Kimdekker/bloktech/assets/95023344/a2f4fe59-5636-4be2-9a13-a3c17397557e)
+![index](https://github.com/Kimdekker/bloktech/assets/95023344/715d7c1e-1e18-41cf-bbcf-a303db640ccd)
+ etc.). 
+<img width="449" alt="rert" src="https://github.com/Kimdekker/bloktech/assets/95023344/02c388a3-0278-45e5-b111-f23aae1cf365">
+
 
 Dat laatste heb ik uiteindelijk een beetje terug geschoven in mijn fronties, omdat die meer weten van hun stukken Front-End.
 
