@@ -1,10 +1,19 @@
 ## week_8
 
-...
+In week 8 was er een hoop te doen, want alles moest nog samenkomen en ik moest een hoop `EJS` frameworks maken en daarbij een hoop routes coderen. Uiteindelijk is alles redelijk gelukt.
 
 ### Product
 
 #### In welke onderwerpen (technisch/visual/interactie) heb je je deze week verdiept?
+
+Ik startte de week met de endpoint strings die opgeslagen stonden in mn database mee te nemen jn m'n fetch URL:
+Wat uiteindelijk was gelukt. Vanaf hier (zie afbeelding) zal thomas alles kunnen stylen en zo maken dat ik vervolgens de backend shizzle er weer op toe kan passen.
+<img width="1194" alt="4444" src="https://github.com/Kimdekker/bloktech/assets/95023344/ba053067-3a5c-45b6-b7bc-a595d86712d7">
+
+
+Verder moest ik me deze week verdiepen in veel dingen die te maken hebben met communiceren tussen een Data API en de eigen database. Was niet mega ingewikkeld,. maar vooral heel veel werk en trail en erroring.
+
+Hier bijvoorbeeld, was ik bezig om een object te posten naar de database, maar dat kostte een paar versies voor ik goed wist wwat werkt en niet.
 
 ```
 router.post('/addArtObject', (req, res) => {
@@ -19,6 +28,8 @@ router.post('/addArtObject', (req, res) => {
     .catch(err => console.error(err)); // Handle errors
   });
 ```
+
+Hieronder heb ik even wat gepuzzeld aan ajax, wat zou moeten zorgen dat iets eerst checkt of iets er al is voor hij het post, maar dat was ook niet helemaal wat ik zocht.
 
 ajax
 ```
@@ -38,6 +49,8 @@ $.ajax({
     }
 });
 ```
+
+En hier dacht ik dat ik geen goeie fetch uit kon voeren omdat iets niet compatible was in de URL, dus dacht ik, ik JSON'ify het stukje en dan wordt het een string...
 
 ```
     let element = document.getElementById("kunstwerkFoto");
@@ -60,20 +73,33 @@ $.ajax({
   });
 ```
 
+Dit hierboven waren allemaal failed attempts, maar ik heb allemaal betere opties gevonden die goed werkte, waardoor het allemaal best fijn werkt. Back-end is meer dan finished, zo in mn eentje vind ik dat er een hoop goed werkt.
+
+Ook moest ik de final CSS ermee toevoegen, wat ervoor zorgte dat ik veel werk moest doen om het compatible te maken, en dat lukte niet zo lekker, omdat t allemaal een beetje door de war was aangeleverd (in verschillende repo's, verschillende soorten code opbouw, img'es verzamelen, script linken etc.). 
+
+Dat laatste heb ik uiteindelijk een beetje terug geschoven in mijn fronties, omdat die meer weten van hun stukken Front-End.
+
 ### Proces
 
 #### Welke oplossingen kan ik gebruiken in mijn product?
 
+Uiteindelijk is alles gewoon gelukt op de manieren hoe ik het bijvoorbeeld vorige week ook deed. Fetchen met axios, MongoDB gebruiken. Heb nog een attempt gedaan om op 1 route wel mongoose te gebruiken, maar dat werkte natuurlijk alsnog niet, jammer...
+
+Ik heb uiteindelijk gekozen om 2 routes wel in de `server.js` te zetten, omdat ze niet wilden meewerken in de /routes folder, omdat er een stukje middelware miste en die kon ik in a weird way niet in die route plaatsen. Het ging om de middleware om de URL te `parseren`
+
 
 #### Welke is het meest geschikt en waarom?
 
+Uiteidelijk heb ik voor alles de meest effectieve en snelle manier gebruikt, wat betekende: veel herhalen en zorgen dat het een beetje 1 geheel wordt. Wat uiteindelijk prima is gelukt. 
 
-### Feedback vragen
 
-Vragen aan mijn teamleden wat betreft het project:
+### Wat had ik graag nog willen doen, maar niet aan toe gekomen:
 
-- Welke html pagina's kan ik nou gaan .ejs'en?
-- Hoever zijn jullie daarin?
+- Zoek functie maken
+- Mongoose toepassen
+- Front end minder statisch maken
+- React componenten toepassen
+- Een pagina maken om de niet gevonden, maar wel opgeslagen objecten te kunnen verder zoeken. Dat kan nu niet.
 
 Vragen aan de docent(en):
 - x
