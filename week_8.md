@@ -13,7 +13,12 @@ Wat uiteindelijk was gelukt. Vanaf hier (zie afbeelding) zal thomas alles kunnen
 
 Verder moest ik me deze week verdiepen in veel dingen die te maken hebben met communiceren tussen een Data API en de eigen database. Was niet mega ingewikkeld,. maar vooral heel veel werk en trail en erroring.
 
-Hier bijvoorbeeld, was ik bezig om een object te posten naar de database, maar dat kostte een paar versies voor ik goed wist wwat werkt en niet.
+Zo moest ik uitvinden hoe ik met 2 data API's van RIJKS, want ja het zijn er 2 > de collection en de details (waar je meer details van 1 werk kan krijgen). Hierin tussen kan je verbinding leggen met elkaar via de `objectNumber`. De objectNumber heb ik dan ook veel gebruikt in URL's zodat ik daar handig de params uit kan halen.
+
+
+Dan heb ik heel veel dingen gedaan, zoals:
+
+Hier was ik bezig om een object te posten naar de database, maar dat kostte een paar versies voor ik goed wist wat werkt en niet.
 
 ```
 router.post('/addArtObject', (req, res) => {
@@ -88,6 +93,7 @@ t linken
 
 
 Dat laatste heb ik uiteindelijk een beetje terug geschoven in mijn fronties, omdat die meer weten van hun stukken Front-End.
+Daardoor moest ik de fronties ook nog vertellen hoe de dev-kim branche werkte en hoe ze de server konden laten draaien via terminal.
 
 ### Proces
 
