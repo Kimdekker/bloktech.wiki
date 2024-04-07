@@ -101,6 +101,8 @@ Daarna heb ik nog routes gemaakt voor de zoek en resultaten pagina, zodat die oo
 
 Ik heb deze week dus heel veel routes aangemaakt, nog veel nieuwe backend gemaakt, veel van geleerd ook weer, heb nu wel echt helemaal door wat er elke keer moet gebeuren om dingen te laten werken.
 
+Als laatst heb ik ervoor gezorgd dat er op elke route een `if else` start met de vraag of er een user is ingelogd, zo ja start de code, zo nee, direct naar login.
+
 ### Proces
 
 #### Welke oplossingen kan ik gebruiken in mijn product?
