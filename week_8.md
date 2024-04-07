@@ -95,6 +95,8 @@ t linken
 Dat laatste heb ik uiteindelijk een beetje terug geschoven in mijn fronties, omdat die meer weten van hun stukken Front-End.
 Daardoor moest ik de fronties ook nog vertellen hoe de dev-kim branche werkte en hoe ze de server konden laten draaien via terminal.
 
+...Vervolgens heb ik alle CSS die niet goed was laten verbeteren, en heb daarna alle `EJS` aangepast zodat de classes overeen komen met elkaar. Vervolgens alles gepulled en gemerged met de main, eventuele merge conficts opgelost en nodige branches gemaakt om netjes te fixen.
+
 ### Proces
 
 #### Welke oplossingen kan ik gebruiken in mijn product?
