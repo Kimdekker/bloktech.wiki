@@ -97,13 +97,19 @@ Daardoor moest ik de fronties ook nog vertellen hoe de dev-kim branche werkte en
 
 ...Vervolgens heb ik alle CSS die niet goed was laten verbeteren, en heb daarna alle `EJS` aangepast zodat de classes overeen komen met elkaar. Vervolgens alles gepulled en gemerged met de main, eventuele merge conficts opgelost en nodige branches gemaakt om netjes te fixen.
 
+Daarna heb ik nog routes gemaakt voor de zoek en resultaten pagina, zodat die ook lekker mee kan met de rest.
+
+Ik heb deze week dus heel veel routes aangemaakt, nog veel nieuwe backend gemaakt, veel van geleerd ook weer, heb nu wel echt helemaal door wat er elke keer moet gebeuren om dingen te laten werken.
+
 ### Proces
 
 #### Welke oplossingen kan ik gebruiken in mijn product?
 
 Uiteindelijk is alles gewoon gelukt op de manieren hoe ik het bijvoorbeeld vorige week ook deed. Fetchen met axios, MongoDB gebruiken. Heb nog een attempt gedaan om op 1 route wel mongoose te gebruiken, maar dat werkte natuurlijk alsnog niet, jammer...
 
-Ik heb uiteindelijk gekozen om 2 routes wel in de `server.js` te zetten, omdat ze niet wilden meewerken in de /routes folder, omdat er een stukje middelware miste en die kon ik in a weird way niet in die route plaatsen. Het ging om de middleware om de URL te `parseren`
+Ik heb uiteindelijk gekozen om 2 routes wel in de `server.js` te zetten, omdat ze niet wilden meewerken in de /routes folder, omdat er een stukje middelware miste en die kon ik in a weird way niet in die route plaatsen. Het ging om de middleware om de URL te `parseren`.
+
+Verder ging het proces gewoon als volgt: bouwen, bouwen, bouwen. Zoals ik zei, ook weer veel van geleerd.
 
 
 #### Welke is het meest geschikt en waarom?
